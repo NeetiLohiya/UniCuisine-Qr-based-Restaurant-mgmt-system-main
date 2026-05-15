@@ -1,0 +1,12 @@
+# UniCuisine Backend / Data Science Requirements
+
+# Note: The main UniCuisine project is built using React, Node.js, and Vite.
+# Dependencies for the web application are managed in package.json using npm.
+
+# If you plan to add Python-based scripts (e.g., for analytics, data science, or automation),
+# you can list those dependencies here. Otherwise, you do not need to install anything from this file.
+
+# Example:
+# pandas>=2.0.0
+# scikit-learn>=1.2.0
+# flask>=2.0.0
